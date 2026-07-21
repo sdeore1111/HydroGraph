@@ -1,0 +1,27 @@
+<svg [attr.viewBox]="'0 0 ' + viewSize + ' ' + viewSize" class="graph-svg">
+  <line
+    *ngFor="let edge of plotEdges()"
+    [attr.x1]="edge.x1"
+    [attr.y1]="edge.y1"
+    [attr.x2]="edge.x2"
+    [attr.y2]="edge.y2"
+    class="edge-line"
+  />
+  <circle
+    *ngFor="let node of plotNodes()"
+    [attr.cx]="node.cx"
+    [attr.cy]="node.cy"
+    r="8"
+    [attr.fill]="colorFor(node.status)"
+    class="node-circle"
+  >
+    <title>Node {{ node.id }} - {{ node.status }}</title>
+  </circle>
+</svg>
+
+<div class="legend">
+  <span class="legend-item"><span class="swatch" [style.background]="statusColors['normal']"></span> Normal</span>
+  <span class="legend-item"><span class="swatch" [style.background]="statusColors['naive-only']"></span> Overflow (naive only)</span>
+  <span class="legend-item"><span class="swatch" [style.background]="statusColors['gnn-only']"></span> Overflow (GNN only)</span>
+  <span class="legend-item"><span class="swatch" [style.background]="statusColors['both']"></span> Overflow (both)</span>
+</div>

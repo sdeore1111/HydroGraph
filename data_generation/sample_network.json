@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "x": 773.9560485559633,
+      "y": 438.8784397520523,
+      "elevation": 26.87,
+      "depth": 4.49,
+      "capacity": 22.9,
+      "base_inflow": 5.01,
+      "flow_rate": 5.01,
+      "overflow": 0.0
+    },
+    {
+      "id": 1,
+      "x": 975.622351636756,
+      "y": 761.1397019903529,
+      "elevation": 14.79,
+      "depth": 1.64,
+      "capacity": 41.42,
+      "base_inflow": 3.827,
+      "flow_rate": 14.64,
+      "overflow": 0.0
+    },
+    {
+      "id": 2,
+      "x": 370.7980242325812,
+      "y": 926.7649888486018,
+      "elevation": 24.15,
+      "depth": 5.11,
+      "capacity": 41.06,
+      "base_inflow": 4.391,
+      "flow_rate": 4.391,
+      "overflow": 0.0
+    },
+    {
+      "id": 3,
+      "x": 227.23872178477689,
+      "y": 554.5847870158348,
+      "elevation": 32.93,
+      "depth": 5.14,
+      "capacity": 50.85,
+      "base_inflow": 5.59,
+      "flow_rate": 12.735,
+      "overflow": 0.0
+    },
+    {
+      "id": 4,
+      "x": 758.0877400853739,
+      "y": 354.5259681298684,
+      "elevation": 29.58,
+      "depth": 5.47,
+      "capacity": 58.48,
+      "base_inflow": 4.808,
+      "flow_rate": 4.808,
+      "overflow": 0.0
+    },
+    {
+      "id": 5,
+      "x": 194.63870785196758,
+      "y": 466.7210037270342,
+      "elevation": 37.32,
+      "depth": 1.77,
+      "capacity": 53.52,
+      "base_inflow": 4.321,
+      "flow_rate": 7.145,
+      "overflow": 0.0
+    },
+    {
+      "id": 6,
+      "x": 744.7621559078171,
+      "y": 967.50973243421,
+      "elevation": 14.99,
+      "depth": 2.85,
+      "capacity": 42.42,
+      "base_inflow": 4.355,
+      "flow_rate": 7.356,
+      "overflow": 0.0
+    },
+    {
+      "id": 7,
+      "x": 189.4713590842857,
+      "y": 129.92150533547164,
+      "elevation": 42.35,
+      "depth": 2.13,
+      "capacity": 52.83,
+      "base_inflow": 2.824,
+      "flow_rate": 2.824,
+      "overflow": 0.0
+    },
+    {
+      "id": 8,
+      "x": 437.1519188723307,
+      "y": 832.6781960578375,
+      "elevation": 22.85,
+      "depth": 2.56,
+      "capacity": 61.28,
+      "base_inflow": 1.185,
+      "flow_rate": 16.156,
+      "overflow": 0.0
+    },
+    {
+      "id": 9,
+      "x": 804.7643574968018,
+      "y": 387.47837903017444,
+      "elevation": 26.48,
+      "depth": 4.41,
+      "capacity": 25.27,
+      "base_inflow": 3.62,
+      "flow_rate": 9.137,
+      "overflow": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 9,
+      "length": 59.93,
+      "slope": 0.00651,
+      "roughness": 0.0118,
+      "flow_rate": 0.708,
+      "pressure_loss": 0.07694
+    },
+    {
+      "source": 0,
+      "target": 1,
+      "length": 380.16,
+      "slope": 0.03178,
+      "roughness": 0.011,
+      "flow_rate": 3.458,
+      "pressure_loss": 0.45499
+    },
+    {
+      "source": 0,
+      "target": 8,
+      "length": 518.18,
+      "slope": 0.00776,
+      "roughness": 0.0115,
+      "flow_rate": 0.844,
+      "pressure_loss": 0.64837
+    },
+    {
+      "source": 1,
+      "target": 6,
+      "length": 309.65,
+      "slope": 0.001,
+      "roughness": 0.0141,
+      "flow_rate": 7.356,
+      "pressure_loss": 32.11482
+    },
+    {
+      "source": 2,
+      "target": 8,
+      "length": 115.13,
+      "slope": 0.01129,
+      "roughness": 0.0137,
+      "flow_rate": 1.391,
+      "pressure_loss": 0.19435
+    },
+    {
+      "source": 2,
+      "target": 6,
+      "length": 376.18,
+      "slope": 0.02435,
+      "roughness": 0.0138,
+      "flow_rate": 3.0,
+      "pressure_loss": 0.63965
+    },
+    {
+      "source": 3,
+      "target": 5,
+      "length": 93.72,
+      "slope": 0.04684,
+      "roughness": 0.0141,
+      "flow_rate": 7.145,
+      "pressure_loss": 0.20158
+    },
+    {
+      "source": 3,
+      "target": 8,
+      "length": 348.42,
+      "slope": 0.02893,
+      "roughness": 0.0128,
+      "flow_rate": 12.735,
+      "pressure_loss": 1.96322
+    },
+    {
+      "source": 4,
+      "target": 9,
+      "length": 57.14,
+      "slope": 0.05426,
+      "roughness": 0.0133,
+      "flow_rate": 4.808,
+      "pressure_loss": 0.06734
+    },
+    {
+      "source": 5,
+      "target": 7,
+      "length": 336.84,
+      "slope": 0.01493,
+      "roughness": 0.0116,
+      "flow_rate": 2.824,
+      "pressure_loss": 0.73899
+    }
+  ]
+}

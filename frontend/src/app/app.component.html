@@ -1,0 +1,30 @@
+<main class="dashboard">
+  <header>
+    <h1>{{ title }}</h1>
+    <p class="subtitle">Naive proportional flow vs. GNN-predicted flow, side by side.</p>
+  </header>
+
+  <button class="generate-btn" (click)="generateNetwork()" [disabled]="loading()">
+    {{ loading() ? 'Generating...' : 'Generate New Network' }}
+  </button>
+
+  <p class="error" *ngIf="error()">{{ error() }}</p>
+
+  <ng-container *ngIf="comparison() as cmp">
+    <app-summary-panel
+      [totalNodes]="network()?.nodes?.length ?? 0"
+      [naiveOverflowCount]="cmp.naive_overflow_count"
+      [gnnOverflowCount]="cmp.gnn_overflow_count"
+    ></app-summary-panel>
+  </ng-container>
+
+  <app-network-graph
+    *ngIf="network()"
+    [network]="network()"
+    [comparisonNodes]="comparison()?.nodes ?? []"
+  ></app-network-graph>
+
+  <p class="empty-state" *ngIf="!network() && !loading()">
+    Click "Generate New Network" to fetch a network from the backend and compare flow models.
+  </p>
+</main>

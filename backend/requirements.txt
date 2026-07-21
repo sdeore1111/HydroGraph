@@ -1,0 +1,8 @@
+# Install torch separately first (CPU build), see README:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+fastapi==0.139.2
+uvicorn==0.51.0
+pydantic==2.13.4
+torch-geometric==2.8.0.post1
+networkx==3.6.1
+numpy==2.5.1

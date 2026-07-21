@@ -1,0 +1,31 @@
+.summary {
+  display: flex;
+  gap: 24px;
+  margin: 16px 0;
+}
+
+.stat {
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: #f4f4f4;
+  min-width: 140px;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.stat.naive {
+  background: #fdf2e0;
+}
+
+.stat.gnn {
+  background: #f1edfa;
+}
